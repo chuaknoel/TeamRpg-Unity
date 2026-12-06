@@ -1,6 +1,6 @@
 # 브랜치 및 승격 절차
 
-개인 작업 원격은 `chuaknoel/TeamRpg`다. `upstream`은 원본을 읽기 위한 주소다. PR을 만들 때 GitHub가 선택한 **base repository**를 확인한다. 현재 기본 브랜치는 `main`이다. Git 이름의 대소문자는 실제 저장소 표기를 따른다.
+작업 원격 `origin`과 PR의 대상 저장소는 `chuaknoel/TeamRpg-Unity`다. `upstream`은 콘솔판 `chuaknoel/TeamRpg`의 읽기 전용 원격이다. 기본 브랜치는 `main`이다. 공통 브랜치 세 개는 콘솔판과 동일한 M27 커밋에서 시작한다.
 
 | 브랜치 | 시작점 | 통합 조건 |
 | --- | --- | --- |
@@ -9,10 +9,10 @@
 | `develop` | 최초 원본 SHA | Test 검증 증거와 승인 제품 변경만 PR, CI·회귀 재실행 |
 | `management/<task-id>` | 기준 또는 현 스펙 | PM 문서·인수 통합 |
 | `design/system/<task-id>`, `design/content/<task-id>` | 기준 또는 현 스펙 | 규칙·콘텐츠 스펙 PM 검토 |
-| `feature/core/<task-id>`, `feature/content/<task-id>` | 승인된 스펙의 기준 | 자체 테스트 및 연관 QA 확인 |
-| `qa/functional/<task-id>`, `qa/playtest/<task-id>` | 검증할 Test SHA | 실제 재현 기록·QA 도구 구분 |
+| `feature/core/*`, `feature/content/*`, `feature/client/*`, `feature/assets/*` | 승인된 스펙의 기준 | 자체 테스트 및 연관 QA 확인 |
+| `qa/functional/*`, `qa/playtest/*`, `qa/build/*` | 검증할 Test SHA | 기능·실플레이·빌드 증거와 QA 도구 분리 |
 
-역할당 Git worktree 하나를 할당한다. 같은 컴퓨터의 worktree는 Git 객체와 설정을 공유하며 파일과 인덱스는 별개다. 다른 worktree 파일에 쓰려면 PM을 통해 소유권부터 정한다. 인수 브랜치 접미사는 모두 `intake`다.
+역할당 Git worktree 하나를 할당한다. 같은 컴퓨터의 worktree는 Git 객체와 설정을 공유하며 파일과 인덱스는 별개다. 다른 worktree 파일에 쓰려면 PM을 통해 소유권부터 정한다. 생성한 브랜치와 담당 범위는 [Unity 작업 인계](UNITY_HANDOFF.md)에 기록한다.
 
 ## Test에서 Develop으로
 
