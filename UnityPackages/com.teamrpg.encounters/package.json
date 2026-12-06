@@ -1,0 +1,14 @@
+{
+  "name": "com.teamrpg.encounters",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "displayName": "TeamRpg Road Encounters",
+  "description": "길 위의 사건 선택, 보류, 재독과 장비 행동을 콘솔판과 공유한다.",
+  "samples": [
+    {
+      "displayName": "길에서 만난 일",
+      "description": "원고를 열고 장비와 지난 선택에 따른 사건을 확인하는 편집기 창",
+      "path": "Samples~/EncounterPreview"
+    }
+  ]
+}

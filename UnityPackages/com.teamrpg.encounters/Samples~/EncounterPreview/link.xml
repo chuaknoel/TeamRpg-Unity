@@ -1,0 +1,7 @@
+<linker>
+  <assembly fullname="TeamRpg.Encounters">
+    <type fullname="TeamRpg.Encounters.RoadScene" preserve="all" />
+    <type fullname="TeamRpg.Encounters.RoadOption" preserve="all" />
+    <type fullname="TeamRpg.Encounters.RoadCondition" preserve="all" />
+  </assembly>
+</linker>

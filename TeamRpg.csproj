@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
@@ -15,7 +15,7 @@
 
   <ItemGroup>
     <PackageReference Include="NAudio" Version="2.2.1" />
-    <Compile Remove="tests/**/*.cs" />
+    <Compile Remove="tests/**/*.cs;UnityPackages/**/Samples~/**/*.cs" />
     <Compile Remove="tools/WindowsLauncher.cs" />
     <None Remove="tests/**/*" />
     <Content Remove="tests/**/*" />
