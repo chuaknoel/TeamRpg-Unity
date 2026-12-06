@@ -398,3 +398,7 @@ FodyWeavers.xsd
 *.sln.iml
 .$In to the Abyss 클래스 구조도.drawio.bkp
 In to the Abyss 클래스 구조도.drawio
+
+# Unity 로컬 패키지의 GUID와 Package Manager 샘플
+!/UnityPackages/**/Samples~/
+!/UnityPackages/**/*.meta

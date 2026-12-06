@@ -55,7 +55,7 @@ internal static class RoadRequestChecks
     {
         var scenes = Load<Scene>("road-meetings.ko.json").ToDictionary(s => s.Id);
         var sheets = Load<Sheet>("road-requests.ko.json");
-        Check(scenes.Count == 16 && sheets.Select(s => s.Scene).ToHashSet().SetEquals(scenes.Keys), "16개 상황의 의뢰 자료 연결");
+        Check(scenes.Count == 18 && sheets.Select(s => s.Scene).ToHashSet().SetEquals(scenes.Keys), "18개 상황의 의뢰 자료 연결");
         int variants = 0, endings = 0;
         foreach (var sheet in sheets)
         foreach (var (choice, copy) in sheet.Options)
@@ -97,7 +97,7 @@ internal static class RoadRequestChecks
             }
             variants++;
         }
-        Check(variants == 34 && endings == 68, "34개 행동과 68개 전달 경로");
+        Check(variants == 38 && endings == 76, "38개 행동과 76개 전달 경로");
         var sample = sheets.Single(s => s.Scene == "awning-shadow").Options["lower"];
         var late = new Dictionary<int, RoadVisit> { [10] = new("awning-shadow", "lower") { HelpedIn = 15 } };
         Check(Number(Context(late, 15), 15, sample.Title) == null && Number(Context(late, 16), 15, sample.Title) != null, "도움이 늦으면 실제 도움 다음 장에 해금");

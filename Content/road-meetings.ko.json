@@ -2,6 +2,7 @@
   {
     "id": "umbrella-tags",
     "title": "손잡이가 같은 우산",
+    "category": "분실물",
     "resident": "yeonji",
     "fromChapter": 4,
     "intro": "소나기가 그친 뒤 우산 세 자루가 남았다. 손잡이는 셋 다 똑같이 검은데, 기다리는 아이는 아직 글을 못 읽는다.",
@@ -23,6 +24,7 @@
   {
     "id": "bell-crossing",
     "title": "두 번 울리는 들보",
+    "category": "나루 신호",
     "resident": "haemuk",
     "fromChapter": 4,
     "intro": "풍경 하나가 처마에 부딪혀 두 번씩 운다. 나루터에서 기다리던 사람들은 첫 배가 벌써 떠난 줄 안다.",
@@ -44,6 +46,7 @@
   {
     "id": "seed-sill",
     "title": "창턱의 젖은 봉투",
+    "category": "종자 보관",
     "resident": "mosae",
     "fromChapter": 4,
     "intro": "콩과 조를 담은 봉투 바닥이 젖었다. 볕이 드는 창턱은 한 뼘밖에 남지 않았다.",
@@ -72,6 +75,7 @@
   {
     "id": "awning-shadow",
     "title": "걸상 하나만큼의 그늘",
+    "category": "쉼터",
     "resident": "jaran",
     "fromChapter": 4,
     "intro": "장터 차양 끝이 바람에 말려 올라갔다. 늘 그 밑에 앉던 생선 장수가 빈 걸상을 이리저리 옮겨 본다.",
@@ -100,6 +104,7 @@
   {
     "id": "rain-line",
     "title": "돌아갈 우산이 선 줄",
+    "category": "분실물",
     "resident": "yeonji",
     "fromChapter": 6,
     "intro": "반납 줄과 대여 줄이 좁은 처마 밑에서 엉켰다. 뒤쪽 사람은 앞에서 무엇을 기다리는지 볼 수 없다.",
@@ -121,6 +126,7 @@
   {
     "id": "drift-sound",
     "title": "물 위로 멀어진 소리",
+    "category": "나루 신호",
     "resident": "haemuk",
     "fromChapter": 6,
     "intro": "물이 불어 배가 먼 쪽 기둥에 닿는다. 뱃사람이 종을 쳤지만 둑까지는 들리지 않았다.",
@@ -142,6 +148,7 @@
   {
     "id": "seed-loan",
     "title": "저녁에 닫히는 씨앗 서랍",
+    "category": "종자 보관",
     "resident": "mosae",
     "fromChapter": 8,
     "intro": "일을 마치고 온 사람들이 번번이 닫힌 서랍 앞에서 돌아간다. 모새의 손에는 마지막 봉투 하나가 남았다.",
@@ -163,6 +170,7 @@
   {
     "id": "dry-seam",
     "title": "빗물이 모이는 솔기",
+    "category": "쉼터",
     "resident": "jaran",
     "fromChapter": 8,
     "intro": "차양에서 떨어진 물이 늘 같은 자리에 고인다. 지나가는 사람마다 그 자리를 크게 돌아간다.",
@@ -184,6 +192,7 @@
   {
     "id": "knot-return",
     "title": "눈을 감고 찾는 반납대",
+    "category": "분실물",
     "resident": "yeonji",
     "fromChapter": 5,
     "intro": "지난번 우산 매듭을 기억한 아이가 낮은 반납대를 만들었다. 키 큰 손님도 알아볼 표시를 하나 더 달고 싶단다.",
@@ -209,6 +218,7 @@
   {
     "id": "second-bell",
     "title": "두 음 사이의 저녁 배",
+    "category": "나루 신호",
     "resident": "haemuk",
     "fromChapter": 7,
     "intro": "두 음을 신호로 쓰기로 한 나루터에 저녁 배가 들어온다. 새로 온 사공은 두 번째 음이 울리기도 전에 발판을 걷으려 한다.",
@@ -234,6 +244,7 @@
   {
     "id": "basket-rattle",
     "title": "수레에서 구르는 빈 병",
+    "category": "운반",
     "resident": "moran",
     "fromChapter": 4,
     "intro": "빈 병을 실은 수레가 돌길에서 멈췄다. 모란은 마지막 두 병을 따로 쥐고 있어 손잡이를 잡을 손이 없다.",
@@ -255,6 +266,7 @@
   {
     "id": "ink-stair",
     "title": "물에 번진 계단 번호",
+    "category": "길 찾기",
     "resident": "dogyeom",
     "fromChapter": 4,
     "intro": "도겸이 염색천을 말리는 사이 계단 번호에 물이 튀어 번졌다. 처음 온 배달꾼이 같은 층을 두 번이나 돈다.",
@@ -276,6 +288,7 @@
   {
     "id": "supper-lids",
     "title": "뚜껑 아래 남겨 둔 저녁",
+    "category": "식사",
     "resident": "inn",
     "fromChapter": 5,
     "intro": "여관 주인이 식은 국 두 그릇을 내려놓았다. 늦게 일을 마치는 사람들 몫인데, 어느 쪽이 덜 짠지 적어 둔 표가 없어졌다.",
@@ -297,6 +310,7 @@
   {
     "id": "rope-window",
     "title": "닫힌 창구에 남은 밧줄",
+    "category": "나루 신호",
     "resident": "naru",
     "fromChapter": 5,
     "intro": "나루가 창구를 닫으려는데 강 건너에서 빈 통을 띄워 보냈다. 받을 사람이 자리를 비우면 통이 물살에 끌려간다.",
@@ -318,6 +332,7 @@
   {
     "id": "hems-night",
     "title": "해 질 무렵의 빨랫줄",
+    "category": "수선",
     "resident": "jaran",
     "fromChapter": 6,
     "intro": "똑같은 남색 앞치마들이 빨랫줄 끝에서 뒤섞였다. 저녁 장사를 앞둔 주인들이 줄 앞에서 발을 동동 구르는 걸 자란이 본다.",
@@ -339,6 +354,7 @@
   {
     "id": "evening-grain",
     "title": "통 바닥에 남은 한 줌",
+    "category": "종자 보관",
     "resident": "mosae",
     "fromChapter": 6,
     "intro": "마지막 씨앗 한 줌이 나무통 틈에 끼었다. 모새는 한 집이 다 가져가기엔 적고, 버리기엔 아깝다고 한다.",
@@ -354,6 +370,54 @@
         "label": "몇 알씩 나눠 작은 싹 잔에 담는다",
         "result": "집집마다 문턱에 작은 잔을 놓았다. 어느 집에 해가 오래 드는지 견줘 볼 수 있다.",
         "echo": "“첫 싹 난 잔은 건넛집 창가에 있더라고요.”"
+      }
+    ]
+  },
+  {
+    "id": "ford-gauge",
+    "title": "사라진 징검돌",
+    "category": "길 찾기",
+    "resident": "naru",
+    "fromChapter": 4,
+    "intro": "어제는 일곱 개이던 징검돌이 오늘은 여섯 개뿐이다. 나루가 바짓단을 걷자 물 밑의 일곱째 돌에서 발이 미끄러진다. 둑 위에선 아이 하나가 빈 물동이를 든 채 기다린다.",
+    "options": [
+      {
+        "id": "mark",
+        "label": "마지막 돌이 잠긴 높이를 교각에 새긴다",
+        "result": "나루가 아이를 마른 둑길로 보낸다. 둘이 젖은 교각에 금을 긋자, 뒤에 온 장꾼도 물과 금을 번갈아 보고 수레를 돌린다.",
+        "echo": "“그 금 하나 보고 돌아간 수레가 셋이야. 물속 돌을 일일이 밟아 볼 뻔했지.”"
+      },
+      {
+        "id": "walk",
+        "label": "물동이를 나눠 들고 둑길로 함께 돌아간다",
+        "result": "둑길 끝에서 아이가 먼저 보이는 집을 가리킨다. 문간에 앉아 있던 어머니가 두 사람 몫의 보리차를 뜬다.",
+        "echo": "“그 집 아이 말이야. 오늘은 둑길로 친구까지 데려왔더라.”"
+      }
+    ]
+  },
+  {
+    "id": "ford-dusk",
+    "title": "등잔 아래 물눈금",
+    "category": "야간 신호",
+    "resident": "haemuk",
+    "fromChapter": 5,
+    "requires": {
+      "event": "ford-gauge",
+      "choice": "mark"
+    },
+    "intro": "해묵이 등잔을 들고 교각 앞을 서성인다. 낮에 새긴 금이 물 위에 있는 듯하다가도 등잔을 옮기면 잠긴 듯하다. 맞은편에선 마지막 배를 기다리는 기침 소리가 난다.",
+    "options": [
+      {
+        "id": "float",
+        "label": "눈금에 흰 나무찌를 달아 물에 띄운다",
+        "result": "나무찌가 낮의 금을 지나 위로 들린다. 해묵이 뱃삯 통을 닫고 건너편을 향해 둑길로 돌라는 말을 전한다.",
+        "echo": "“어제 등잔만 믿었으면 한 배 더 띄웠을 거요. 흰 찌가 먼저 들렸지.”"
+      },
+      {
+        "id": "caller",
+        "label": "양쪽 나루에서 물높이를 소리 내어 맞춰 본다",
+        "result": "건너편 사공이 먼저 돌이 잠겼다고 외친다. 해묵이 그 말을 줄 끝까지 전하자 기다리던 사람들이 짐을 다시 묶는다.",
+        "echo": "“이젠 건너편 대답까지 듣고서야 마지막 배 종을 치오.”"
       }
     ]
   }
