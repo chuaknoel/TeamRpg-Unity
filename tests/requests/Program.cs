@@ -123,6 +123,8 @@ try
         dispatch!.World.Requests == null && JsonNode.Parse(File.ReadAllBytes(second.FilePath))!["version"]!.GetValue<int>() == 2, "분리 슬롯 및 구 형식 유지");
     Console.WriteLine("PASS 초반 3편, v1→v4 이어하기·원본 백업, 동시 저장 거절, 실패·예외 복구, 독립 슬롯, 잘못된 진척 거절");
     BoardChecks.Run(args, slot, saved => Journal(saved), States);
+    using (var manuscript = File.OpenRead(Path.Combine(AppContext.BaseDirectory, "Content", "road-meetings.ko.json")))
+        Console.WriteLine(EncounterChecks.Verify(manuscript));
     RoadChecks.Run(slot);
     RoadRequestChecks.Run(slot);
 }

@@ -41,6 +41,8 @@ jobs:
           dotnet-version: '8.0.428'
       - name: 복원
         run: dotnet restore TeamRpg.csproj
+      - name: Unity용 사건 패키지 .NET Standard 2.1 빌드
+        run: dotnet build tests/unity/Encounters.Compatibility.csproj -c Release
       - name: Release 빌드
         run: dotnet build TeamRpg.csproj --configuration Release --no-restore
       - name: 배포 폴더 생성
@@ -118,5 +120,7 @@ jobs:
           python tests/firstplay/m27_friction.py "$publish/TeamRpg.exe" "$env:RUNNER_TEMP/m27-friction"
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           python tests/firstplay/weapon_listing.py "$publish/TeamRpg.exe" "$env:RUNNER_TEMP/m27-weapon-list"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python tests/firstplay/road_encounters.py "$publish/TeamRpg.exe" "$env:RUNNER_TEMP/road-encounters"
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           python tests/firstplay/combat_retry.py "$publish/TeamRpg.exe" "$env:RUNNER_TEMP/m27-combat-retry"

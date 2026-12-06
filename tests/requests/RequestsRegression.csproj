@@ -6,6 +6,7 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="../unity/EncounterChecks.cs" Link="EncounterChecks.cs" />
     <Reference Include="TeamRpg"><HintPath>$(GamePublishDir)/TeamRpg.dll</HintPath></Reference>
     <None Include="$(GamePublishDir)/Content/**/*.json" Link="Content/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="Always" />
     <None Include="../m3/fixtures/crown-v1.json" Link="old-slot.json" CopyToOutputDirectory="Always" />
